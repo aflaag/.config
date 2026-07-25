@@ -1,6 +1,7 @@
 # Set env variables
 export ZSH="$HOME/.oh-my-zsh"
 export PATH="/home/aless/.cargo/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
 
 # Theme
 ZSH_THEME="robbyrussell"

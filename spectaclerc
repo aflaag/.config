@@ -1,5 +1,5 @@
 [Annotations]
-annotationToolType=3
+annotationToolType=7
 arrowShadow=false
 ellipseStrokeColor=255,0,4
 ellipseStrokeWidth=10
@@ -23,8 +23,8 @@ ocrLanguages=afr
 window-position=463,328
 
 [ImageSave]
-lastImageSaveAsLocation=file:///home/aless/Desktop/notes/logic-cs/assets/Am.png
-lastImageSaveLocation=file:///home/aless/regalo.png
+lastImageSaveAsLocation=file:///home/aless/Schermata_20260722_104520.png
+lastImageSaveLocation=file:///home/aless/Schermata_20260722_104520.png
 translatedScreenshotsFolder=Schermate
 
 [Save]
