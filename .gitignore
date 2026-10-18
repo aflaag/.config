@@ -2,7 +2,9 @@
 
 /dconf
 /coc
+/ChatGPT
 /Code
+/Codex
 /fontforge
 /GIMP
 /google-chrome
@@ -11,6 +13,7 @@
 /ghc
 /go
 /libreoffice
+/QDirStat
 /Ryujinx
 /VirtualBox
 /vlc
