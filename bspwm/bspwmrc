@@ -19,10 +19,12 @@ bspc config gapless_monocle      true
 # exec dunst & # run dunst
 # exec /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1 # run polkit agent
 
-xsetroot -cursor_name left_ptr &  # fix cursor
-sct 3800 &                        # set yellow filter
+xsetroot -cursor_name left_ptr  # fix cursor
+xset s off
+xset -dpms
+sct 3800                        # set yellow filter
 picom &                           # run compositor
 polybar --config=$HOME/.config/polybar/config &  # run polybar
 dunst &                           # run dunst
 /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1 &  # run polkit agent
-feh --bg-scale /usr/share/wallpapers/wallpaper.png &              # restore background
+feh --bg-scale /usr/share/wallpapers/wallpaper.png              # restore background
